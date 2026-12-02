@@ -304,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0231-power-of-two) |
 | [0537-complex-number-multiplication](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0537-complex-number-multiplication) |
 | [0628-maximum-product-of-three-numbers](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0633-sum-of-square-numbers) |
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0231-power-of-two) |
 | [0784-letter-case-permutation](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0784-letter-case-permutation) |
 | [0832-flipping-an-image](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0832-flipping-an-image) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -460,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0234-palindrome-linked-list) |
 ## Divide and Conquer
 |  |

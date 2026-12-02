@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0680-valid-palindrome-ii) |
+| [0784-letter-case-permutation](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0784-letter-case-permutation) |
 | [0844-backspace-string-compare](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0844-backspace-string-compare) |
 | [0942-di-string-match](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0942-di-string-match) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0784-letter-case-permutation](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0784-letter-case-permutation) |
 | [0832-flipping-an-image](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0832-flipping-an-image) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -432,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0784-letter-case-permutation](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/0784-letter-case-permutation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/TharaniDharan-R/Leetcode-Problem-Solving/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Combinatorics

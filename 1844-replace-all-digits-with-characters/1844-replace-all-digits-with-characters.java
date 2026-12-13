@@ -8,7 +8,7 @@ class Solution {
         else{
           //  int c=s.charAt(i);
         ans += (char)(s.charAt(i-1) + (s.charAt(i) - '0')); 
-       // ans+='c'+1;   
+       // ans+=(char)('a'+1);   
            }
       }
       return ans;  
